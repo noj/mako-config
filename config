@@ -5,12 +5,12 @@ width=300
 height=110
 border-size=2
 border-color=#65737e
-border-radius=15
+border-radius=4
 icons=0
 max-icon-size=64
 default-timeout=5000
 ignore-timeout=1
-font=B612 12
+font=B612 10
 
 [urgency=low]
 border-color=#65737e
